@@ -12,6 +12,7 @@ Updates bei personen.xml (neue Personen, Inhalte etc.) erfolgen unregelmäßig u
 
 *(Protokolle und Namensliste werden spätestens 24h nach Veröffentlichung hier auch auf der Webseite fraktionsprotokolle.de abrufbar sein.)*
 
+- 2026-12-01: REST-API.md – Information zur Nutzung der REST-API hinzugefügt. 
 - 2026-11-17: Aktualisierung der Personen-Liste und der weiterhin vorläufigen Schlagwortliste (tei-fpv.xml). Korrekturen und Qualitätsverbesserung innerhalb der Protokolle (zB fehlerhafte XML:IDs innerhalb von `<note>`, Korrekturen von falsch zugeordneten Personen, falsche GND-Nummern).
 - 2026-09-14: Personen-Liste aktualisiert, Stand 31. August 2026. Fehlerkorrektur beim Eintrag zu Gert Bastian (falsche GND korrigiert). Genauere Hinweise zur verwendeten Datenquelle beim Deutschen Bundestag und zum Zeitraum des Datenimports.
 - 2026-08-24: idno type="DOI" zum Schema hinzugefügt

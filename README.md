@@ -46,6 +46,14 @@ Gleiches gilt auch für das Schlagwortregister `tei-fpv.xml`. Es basiert auf dem
 
 Eine Beacon-Datei (XML:ID und GND-Nummer) findet sich unter [https://fraktionsprotokolle.de/beacon_kgparl.txt](https://www.fraktionsprotokolle.de/beacon_kgparl_gnd.txt)
 
+### REST-API
+
+Unter https://api.fraktionsprotokolle.de/ befindet sich eine lesende HTTP-/REST-Schnittstelle für Personen, Protokolle und Metadaten der Edition in den Formaten JSON, XML und TEI. 
+
+Eine solche API (Programmierschnittstelle) ermöglicht es, die Inhalte der Edition – etwa Personenregister oder Metadaten – direkt und automatisiert über Webadressen abzurufen, ohne die Webseite manuell durchklicken zu müssen. So lassen sich die Daten in strukturierten Formaten (JSON, XML oder TEI) einfach in eigene Skripte, Forschungsprojekte oder Auswertungswerkzeuge übernehmen. Die Schnittstelle liefert jedoch keine Volltexte.
+
+Eine Dokumentation findet sich unter [REST-API.md](REST-API.md).
+
 ## Veröffentlichungszyklus
 
 Updates für dieses Repositorium werden veröffentlicht, sobald neue oder geänderte Dateien auf fraktionsprotokolle.de zu finden sind. Die Veröffentlichungen umfassen Korrekturen an bereits veröffentlichten und edierten Protokollen, digitalisierte und in XML konvertierte Printveröffentlichung und neue Publikationen. Sobald die Retrodigitalisierung und semantische Erschließung der bislang auf PDF basierenden alten Edition abgeschlossen ist, werden die Sitzungsprotokolle für neue Wahlperioden und Fraktionen bzw. Gruppen voraussichtlich im Drei-Jahres-Rhythmus veröffentlicht.
