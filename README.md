@@ -50,7 +50,7 @@ Eine Beacon-Datei (XML:ID und GND-Nummer) findet sich unter [https://fraktionspr
 
 Unter https://api.fraktionsprotokolle.de/ befindet sich eine lesende HTTP-/REST-Schnittstelle für Personen, Protokolle und Metadaten der Edition in den Formaten JSON, XML und TEI. 
 
-Eine solche API (Programmierschnittstelle) ermöglicht es, die Inhalte der Edition – etwa Personenregister oder Metadaten – direkt und automatisiert über Webadressen abzurufen, ohne die Webseite manuell durchklicken zu müssen. So lassen sich die Daten in strukturierten Formaten (JSON, XML oder TEI) einfach in eigene Skripte, Forschungsprojekte oder Auswertungswerkzeuge übernehmen. Die Schnittstelle liefert jedoch keine Volltexte.
+Eine solche API (Programmierschnittstelle) ermöglicht es, die Inhalte der Edition – etwa Personenregister oder Metadaten – direkt und automatisiert über Webadressen abzurufen, ohne die Webseite manuell durchklicken zu müssen. So lassen sich die Daten in strukturierten Formaten (JSON, XML oder TEI) einfach in eigene Skripte, Forschungsprojekte oder Auswertungswerkzeuge übernehmen.
 
 Eine Dokumentation findet sich unter [REST-API.md](REST-API.md).
 
